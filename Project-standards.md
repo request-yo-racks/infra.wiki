@@ -1,0 +1,97 @@
+## Objectives
+
+The goal of this document is to provide the developers with clear guidelines to manage their projects.
+
+It is important to emphasize that the usage of specific tools will not be enforced, except for special cases (i.e. docker for containers), but instead the concepts will have to be implemented (i.e. projects must provide unit tests).
+
+To allow the developers to start quickly, generators will be provided when applicable.
+
+## Standards
+
+* Service API must be defined using the OpenAPI 3.0.1 specification (https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.1.md)
+* Projects must provide a way to build artifacts using standard tools (i.e. no custom scripts made for a specific machine/environment)
+  * a package or binary depending on the language
+  * a docker image
+* Projects must comply with CI tasks
+  * Formatter
+  * Linters
+    * Code
+    * Docstrings
+  * Static analyzers
+  * Documentation
+  * Unit test
+  * Coverage
+    * Must never regress
+    * Think about your teammates who worked on increasing this coverage 
+    * Use online services like https://coveralls.io/ or https://codecov.io/
+    * Use feature tests
+      * Try to cover 100% of use cases
+         * This is more important the unit test coverage
+         * It will end up increasing unit test coverage anywway
+* Projects must include a Changelog following the "Keep a Changelog" recommendation (https://keepachangelog.com/en/1.0.0/)
+* Project must adhere to Semantic Versioning (https://semver.org/spec/v2.0.0.html)
+* Projects must use templates
+  * Issues
+  * Pull Request
+* Projects must be documented
+* Projects must automate all their maintenance tasks
+  * Must ensure reproducibility
+  * A Makefile or a package.json at the root of the project is a good example of how to automate maintenance tasks. The commands must be backed by a set of bash scripts.
+
+## Recommendation per language
+
+Recommendations are provided to help the developers choose the right tool for the right task without spending too much time on the research phase.
+
+### All
+
+* Changelog: https://github.com/
+* Project templates
+  * Github
+    * Issues: https://github.com/
+    * Pull Requests: https://github.com/
+
+### Python
+
+* Packaging
+  * Use PBR to create a package (https://docs.openstack.org/pbr/latest/)
+  * Package the application as a wheel (.whl) (https://pypi.org/project/wheel/)
+* CI tasks
+  * Formatter
+    * YAPF: https://github.com/google/yapf
+  * Linters
+    * pycodestyle (https://github.com/PyCQA/pycodestyle)
+    * pydocstyle (https://github.com/PyCQA/pydocstyle)
+  * Static analyzers
+    * PyFlakes (https://github.com/PyCQA/pyflakes)
+    * Pylint (https://github.com/PyCQA/pylint)
+    * McCabe's script (https://github.com/PyCQA/mccabe)
+  * Documentation
+    * Sphinx (http://www.sphinx-doc.org/en/master/)
+  * Unit tests
+    * Pytest with plugins (https://docs.pytest.org/en/latest/)
+      * pytest-cov (https://github.com/pytest-dev/pytest-cov)
+      * pytest-mock (https://github.com/pytest-dev/pytest-mock/)
+      * pytest-socket (https://github.com/miketheman/pytest-socket)
+    * Coverage
+      * coverage.py (https://github.com/nedbat/coveragepy)
+* Maintainance tasks automation
+    * Makefile: https://github.com/
+
+#### Remarks
+
+* Flake8 (https://github.com/PyCQA/flake8) can be used as a wrapper for PyFlakes, pycodestyle, and Ned Batchelder's McCabe script.
+* Tox (https://tox.readthedocs.io/en/latest/) should be used to orchestrate **ALL** the CI tasks.
+https://github.com/
+
+## Node.js/React
+
+* CI Tasks
+  * Formatter
+    * Prettier: https://prettier.io/
+  * Linters
+    * ESLint: https://eslint.org/
+  * Unit tests:
+    * Framework: Jest: https://jestjs.io/
+    * Coverage: Jest: https://jestjs.io/
+* Maintainance tasks automation
+  * `package.json`: https://github.com/
