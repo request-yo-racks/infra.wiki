@@ -8,7 +8,7 @@ To allow the developers to start quickly, generators will be provided when appli
 
 ## Standards
 
-* Service API must be defined using the OpenAPI 3.0.1 specification (https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.1.md)
+* Service API must be defined using the OpenAPI 3.0.2 specification (https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.2.md)
 * Projects must provide a way to build artifacts using standard tools (i.e. no custom scripts made for a specific machine/environment)
   * a package or binary depending on the language
   * a docker image
