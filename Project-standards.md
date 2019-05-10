@@ -70,9 +70,13 @@ Recommendations are provided to help the developers choose the right tool for th
     * Sphinx (http://www.sphinx-doc.org/en/master/)
   * Unit tests
     * Pytest with plugins (https://docs.pytest.org/en/latest/)
-      * pytest-cov (https://github.com/pytest-dev/pytest-cov)
-      * pytest-mock (https://github.com/pytest-dev/pytest-mock/)
-      * pytest-socket (https://github.com/miketheman/pytest-socket)
+      * [pytest-asyncio](https://github.com/pytest-dev/pytest-asyncio)
+      * [pytest-bdd](https://github.com/pytest-dev/pytest-bdd)
+      * [pytest-cov](https://github.com/pytest-dev/pytest-cov)
+      * [pytest-mock](https://github.com/pytest-dev/pytest-mock/)
+      * [pytest-rerunfailures](https://github.com/pytest-dev/pytest-rerunfailures)
+      * [pytest-socket](https://github.com/miketheman/pytest-socket)
+      * [pytest-xdist](https://github.com/pytest-dev/pytest-xdist)
     * Coverage
       * coverage.py (https://github.com/nedbat/coveragepy)
 * Maintainance tasks automation
