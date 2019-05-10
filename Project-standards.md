@@ -78,9 +78,9 @@ Recommendations are provided to help the developers choose the right tool for th
       * [pytest-socket](https://github.com/miketheman/pytest-socket)
       * [pytest-xdist](https://github.com/pytest-dev/pytest-xdist)
     * Coverage
-      * coverage.py (https://github.com/nedbat/coveragepy)
+      * [coverage.py](https://github.com/nedbat/coveragepy)
 * Maintainance tasks automation
-    * Makefile: https://github.com/
+    * [Makefile](https://github.com/scrapd/scrapd/blob/master/Makefile)
 
 #### Remarks
 
