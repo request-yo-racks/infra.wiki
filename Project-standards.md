@@ -99,4 +99,4 @@ https://github.com/
     * Framework: Jest: https://jestjs.io/
     * Coverage: Jest: https://jestjs.io/
 * Maintainance tasks automation
-  * `package.json`: https://github.com/
+  * `package.json`: https://github.com/scrapd/scrapdviz/blob/master/package.json
