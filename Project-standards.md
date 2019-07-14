@@ -53,12 +53,49 @@ Recommendations are provided to help the developers choose the right tool for th
 
 ### Python
 
+* Project source layout
+```bash
+.
+├── CHANGELOG.md
+├── Dockerfile
+├── LICENSE
+├── README.rst
+├── assets
+│   └── logos
+├── code-of-conduct.md
+├── contrib
+│   └── scrapd-complete.sh
+├── contributors.md
+├── docs
+│   └── source
+├── noxfile.py
+├── requirements-dev.txt
+├── requirements.txt
+├── scrapd
+│   ├── __init__.py
+│   ├── cli
+│   ├── core
+│   └── main.py
+├── setup.cfg
+├── setup.py
+├── tasks.py
+└── tests
+    ├── __init__.py
+    ├── core
+    ├── data
+    ├── features
+    ├── mock_data.py
+    ├── step_defs
+    └── test_common.py
+```
 * Packaging
   * Use PBR to create a package (https://docs.openstack.org/pbr/latest/)
-  * Package the application as a wheel (.whl) (https://pypi.org/project/wheel/)
+    * Package the application as a wheel (.whl) (https://pypi.org/project/wheel/)
+  * _Alternative_: [Poetry](https://github.com/sdispater/poetry)
 * CI tasks
   * Formatter
     * YAPF: https://github.com/google/yapf
+    * _Alternative_: [Black](https://github.com/python/black)
   * Linters
     * pycodestyle (https://github.com/PyCQA/pycodestyle)
     * pydocstyle (https://github.com/PyCQA/pydocstyle)
@@ -79,14 +116,16 @@ Recommendations are provided to help the developers choose the right tool for th
       * [pytest-xdist](https://github.com/pytest-dev/pytest-xdist)
     * Coverage
       * [coverage.py](https://github.com/nedbat/coveragepy)
-* Maintainance tasks automation
-    * [Makefile](https://github.com/scrapd/scrapd/blob/master/Makefile)
+* Maintenance tasks automation
+  * [Invoke](https://github.com/pyinvoke/invoke) + [Nox](https://github.com/theacodes/nox)
+  * _Alternative_: [Makefile](https://github.com/scrapd/scrapd/blob/master/Makefile)
 
 #### Remarks
 
 * Flake8 (https://github.com/PyCQA/flake8) can be used as a wrapper for PyFlakes, pycodestyle, and Ned Batchelder's McCabe script.
-* Tox (https://tox.readthedocs.io/en/latest/) should be used to orchestrate **ALL** the CI tasks.
+* Tox (https://tox.readthedocs.io/en/latest/) can be used as an alternative to orchestrate **ALL** the CI tasks.
 https://github.com/
+* [EditorConfig](https://editorconfig.org/) should be use to standardize editor configurations.
 
 ## Node.js/React
 
