@@ -45,11 +45,12 @@ Recommendations are provided to help the developers choose the right tool for th
 
 ### All
 
-* Changelog: https://github.com/
+* [Changelog](https://github.com/scrapd/scrapd/blob/master/CHANGELOG.md)
 * Project templates
   * Github
-    * Issues: https://github.com/
-    * Pull Requests: https://github.com/
+    * [Issues](https://github.com/scrapd/scrapd/blob/master/.github/ISSUE_TEMPLATE.md)
+    * [Pull Requests](https://github.com/scrapd/scrapd/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
+    * [Contributing](https://github.com/scrapd/scrapd/blob/master/.github/CONTRIBUTING.rst
 
 ### Python
 
