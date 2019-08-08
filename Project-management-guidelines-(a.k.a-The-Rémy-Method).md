@@ -11,6 +11,7 @@ These guidelines are a collection of concepts gathered from leading several proj
 * Define milestones
   * Group similar issues together.
   * Try associating dates to them.
+  * You can treat (some of) them as mini releases.
 
 ### Setup a budget
   * There are tools to ACCURATELY compute how much the infrastructure would cost you. USE them!
@@ -93,6 +94,11 @@ These guidelines are a collection of concepts gathered from leading several proj
 
 * Build your team
   * Reward your members by promoting them
+    * Don't feel worried about doing so
+      * Nothing can really happen to your project
+      * Worst case scenario you should be able to revert anything bad
+      * There are probably multiple up to date copies of your project around
+    * It usually means a lot to the contributors!
     * Organization members -- read-only access
       * After a few relevant actions (couple PRs and/or reviews, attending meetings, etc.)
       * Not associated to a team yet
