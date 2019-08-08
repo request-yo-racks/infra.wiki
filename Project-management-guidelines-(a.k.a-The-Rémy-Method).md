@@ -1,6 +1,6 @@
 These guidelines are a collection of concepts gathered from leading several projects in a work environment or with volunteers.
 
-## Before starting
+## Thinking of starting 
 
 * Time management
   * Time box a recurring slot
@@ -18,24 +18,31 @@ These guidelines are a collection of concepts gathered from leading several proj
   * Think about non tech savvy people -- all backgrounds
 
 * Be ready to teach
-
-* Automate everything
-
+* Put automation in your mindset
 * Remember to Have fun
 
-## At the very beginning 
-
-* Set expectations
-  * Define core values:
-    * Have fun, Meet people, Learn new things
-  * Define simple rules
-    * Everything must be automated, Everything must be tested, Everything must be documented
+## Before starting
 
 * Make sure you establish a strong relationship with your stakeholder
 * Make sure you have a deployment plan to start small but with a strategy to go big
 * Make sure you can publish your work from the very early stages
 
+* Define core values:
+  * Have fun, Meet people, Learn new things
+* Define simple rules
+  * Everything must be automated, Everything must be tested, Everything must be documented
+
 * Define project standards
+
+## At the very beginning 
+
+* Set expectations
+* Organize the projects
+  * Be consistent across all projects
+  * Implement your standards
+  * Automate everything you can
+
+## During the development process
 
 ---
 * Listen to the expertise of OA members
