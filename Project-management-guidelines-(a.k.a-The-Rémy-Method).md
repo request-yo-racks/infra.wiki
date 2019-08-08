@@ -1,6 +1,6 @@
 These guidelines are a collection of concepts gathered from leading several projects in a work environment or with volunteers.
 
-## Thinking of starting 
+## When you are thinking of starting 
 
 ### Time management
 
@@ -8,11 +8,13 @@ These guidelines are a collection of concepts gathered from leading several proj
   * Does not need to be a long, but it **MUST** be consistent. - No excuses.
 * Set deadlines for releases
   * Release often, don't wait for the perfect project.
-* Define milestones 
+* Define milestones
+  * Group similar issues together.
   * Try associating dates to them.
 
 ### Setup a budget
   * There are tools to ACCURATELY compute how much the infrastructure would cost you. USE them!
+  * The project should at least be able to acquire a domain name (~$14).
 
 ### Not all contributors will be senior software engineers
   * Think about all levels
@@ -35,7 +37,7 @@ These guidelines are a collection of concepts gathered from leading several proj
 - [ ] Think automation
 - [ ] Don't forget to have fun
 
-## Before starting
+## When you are ready to start
 
 ### Make sure to have...
 
@@ -44,10 +46,6 @@ These guidelines are a collection of concepts gathered from leading several proj
 #### ...a deployment plan to start small but with a strategy to go big
 
 #### ...a way to publish your work from the very early stages
-
-* Make sure you establish a strong relationship with your stakeholder
-* Make sure you have a deployment plan to start small but with a strategy to go big
-* Make sure you can publish your work from the very early stages
 
 ### Define core values:
 
@@ -68,42 +66,39 @@ These guidelines are a collection of concepts gathered from leading several proj
 - [ ] Minimal set of rules
 - [ ] Project standards
 
-## At the very beginning 
+## At the very beginning of the process
 
 * Set expectations
   * Use your core values and rules
 * Organize the projects
   * Be consistent across all projects
+    * Define labels (sames for ALL projects)
+    * Create teams
   * Implement your standards
+    * Use scaffolding (i.e. cookiecutter)
   * Automate everything you can
+    * Use mergify
+    * Use stale bot
+* Acquire a domain name
+* Design a logo or a mascot 
+
+### Checklist
+
+- [ ] Set expectations
+- [ ] Organize the project in a consistent and repeatable fashion
+- [ ] Acquire a domain name
+- [ ] Design a logo or a mascot
 
 ## During the development process
 
----
-* Listen to the expertise of OA members
-* Time management
-  * Time box a recurring slot - Does not need to be a long, but it **MUST** be consistent. - No excuses.
-  * Set deadlines for releases - Release often, don't wait for the perfect project.
-  * Define milestones -- try associating dates to them
-* Setup a budget
-  * There are tools to ACCURATELY compute how much the infrastructure would cost you. USE them!
-* Not all contributors will be senior software engineers
-  * Think about all levels
-  * Think about non tech savvy people
-* Be ready to teach
-* Automate everything
-* Have fun
+* Build your team
+  * Reward your members by promoting them
+    * Organization members -- read-only access
+      * After a few relevant actions (couple PRs and/or reviews, attending meetings, etc.)
+      * Not associated to a team yet
+    * Co-maintainers -- write access
+      * After more significant actions
+        * At this point the member's involvement in the project is trusted
+        * Be sure that the member can start doing meaningful code reviews, on-boarding and advocating for the project
+      * Only members of specific teams gain write access
 
-***
-
-* Define core values
-  * Have fun, Meet people, Learn new things
-* Set expectations
-  * Everything must be automated, Everything must be tested, Everything must be documented
-* Make sure you establish a strong relationship with your stakeholder
-* Make sure you have a deployment plan to start small but with a strategy to go big
-* Make sure you can publish your work from the very early stages
-
-***
-
-* Define project standards
