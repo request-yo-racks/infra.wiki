@@ -2,7 +2,7 @@ These guidelines are a collection of concepts gathered from leading several proj
 
 ## When you are thinking of starting 
 
-Starting a project is an amazing endeavor, but it requires it bit of planing and preparation beforehand. Here is a list of items you should consider first.
+Starting a project is an amazing endeavor, but it requires a bit of planing and preparation beforehand. Here is a list of items you should consider first.
 
 ### Time management
 
@@ -16,33 +16,36 @@ It is better to work 4 times 1h, than 1 time 4h. Set a recurring time slot in yo
 
 #### Set deadlines for releases
 
-This will help you and your contributors to gauge the progress more easily. It also help with goals and the [Parkinson law](https://www.time-management-success.com/parkinsons-law.html).
+This will help you and your contributors to gauge the progress more easily. It also helps with goals and the [Parkinson law](https://www.time-management-success.com/parkinsons-law.html).
 
 Remember to release often. Don't wait for the perfect project.
 
 #### Define milestones
 
-Releases can be broken down into milestones. It will provide a better sense of achievement as people will be able to to visually associate a percentage and the number of issues to it.
+Releases can be broken down into milestones. It will provide a better sense of achievement as people will be able to visually associate the percentage of advancement and the number of opened/closed issues to it.
 
-You can see milestones as a group of issues targeting the goal.
+You can see milestones as a group of issues targeting a similar goal.
 
-Combine it to a completion date and contributors can now associate the workload (done or left) to an amount of days.
+Combine it to a completion date and contributors can now associate the workload (done or left) with an amount of days.
 
-A byproduct of using milestones is that you can often see them as mini releases!
+A byproduct of using milestones is that you can often see them as mini releases! Leverage them to release often.
 
 ### Setup a budget
 
-A project does not necessarily need to be costly, but it can quickly become exorbitant if you don't manage it properly.
+A project does not necessarily need to be costly, but its price can quickly become exorbitant if you don't manage it properly.
 
 However, a project should always be able to acquire a domain name (~$14/year). You do not need to get it right away, but you must be ready to get it when you will need it. Some people like to secure it as soon as possible, others only if/when they have something to show. That should be your only initial expenditure. And probably the only one, at least until you have a growing proof of concept.
 
-Later in the process, you may need to start using paying services and cloud computing resources. Be sure to monitor their costs.  There are tools to ACCURATELY compute how much the infrastructure would cost you. USE them!
+Later in the process, you may need to start using paying services and cloud computing resources. Be sure to monitor their costs.  There are tools to accurately compute how much the infrastructure would cost you. Do NOT ignore them!
 * [AWS Simple Monthly calculator](https://calculator.s3.amazonaws.com/index.html)
   * Soon being replaced by [AWS Pricing Calculator](https://calculator.aws/#/)
 * [Google Cloud pricing calculator](https://cloud.google.com/products/calculator/)
 * [Azure pricing calculator](https://azure.microsoft.com/en-us/pricing/calculator/)
 
 ### Not all contributors will be senior software engineers
+
+Contributors will have a wide range of skills. Use this to the advantage of your project. But to do so, you need to be able to accommodate all sorts of profiles.
+
   * Think about all levels
   * Think about non tech savvy people -- all backgrounds
 
