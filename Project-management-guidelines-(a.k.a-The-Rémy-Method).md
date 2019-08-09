@@ -31,8 +31,16 @@ Combine it to a completion date and contributors can now associate the workload 
 A byproduct of using milestones is that you can often see them as mini releases!
 
 ### Setup a budget
-  * There are tools to ACCURATELY compute how much the infrastructure would cost you. USE them!
-  * The project should at least be able to acquire a domain name (~$14).
+
+A project does not necessarily need to be costly, but it can quickly become exorbitant if you don't manage it properly.
+
+However, a project should always be able to acquire a domain name (~$14/year). You do not need to get it right away, but you must be ready to get it when you will need it. Some people like to secure it as soon as possible, others only if/when they have something to show. That should be your only initial expenditure. And probably the only one, at least until you have a growing proof of concept.
+
+Later in the process, you may need to start using paying services and cloud computing resources. Be sure to monitor their costs.  There are tools to ACCURATELY compute how much the infrastructure would cost you. USE them!
+* [AWS Simple Monthly calculator](https://calculator.s3.amazonaws.com/index.html)
+  * Soon being replaced by [AWS Pricing Calculator](https://calculator.aws/#/)
+* [Google Cloud pricing calculator](https://cloud.google.com/products/calculator/)
+* [Azure pricing calculator](https://azure.microsoft.com/en-us/pricing/calculator/)
 
 ### Not all contributors will be senior software engineers
   * Think about all levels
