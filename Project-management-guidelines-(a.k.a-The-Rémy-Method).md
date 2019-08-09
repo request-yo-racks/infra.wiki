@@ -2,16 +2,33 @@ These guidelines are a collection of concepts gathered from leading several proj
 
 ## When you are thinking of starting 
 
+Starting a project is an amazing endeavor, but it requires it bit of planing and preparation beforehand. Here is a list of items you should consider first.
+
 ### Time management
 
-* Time box a recurring slot
-  * Does not need to be a long, but it **MUST** be consistent. - No excuses.
-* Set deadlines for releases
-  * Release often, don't wait for the perfect project.
-* Define milestones
-  * Group similar issues together.
-  * Try associating dates to them.
-  * You can treat (some of) them as mini releases.
+Time is your most precious asset. Manage it wisely! Makes sure that you show you value the time of your contributors as well.
+
+#### Time box the effort regularly
+
+Procrastination is the enemy of success. To defeat it, make sure that you work routinely on your project. No excuses. Simply saying "I'll work on it during my free time" is a recipe for failure. People don't magically "have" time. You need to make the time for things that matter. And your project should matter!
+
+It is better to work 4 times 1h, than 1 time 4h. Set a recurring time slot in your calendar. Be consistent.
+
+#### Set deadlines for releases
+
+This will help you and your contributors to gauge the progress more easily. It also help with goals and the [Parkinson law](https://www.time-management-success.com/parkinsons-law.html).
+
+Remember to release often. Don't wait for the perfect project.
+
+#### Define milestones
+
+Releases can be broken down into milestones. It will provide a better sense of achievement as people will be able to to visually associate a percentage and the number of issues to it.
+
+You can see milestones as a group of issues targeting the goal.
+
+Combine it to a completion date and contributors can now associate the workload (done or left) to an amount of days.
+
+A byproduct of using milestones is that you can often see them as mini releases!
 
 ### Setup a budget
   * There are tools to ACCURATELY compute how much the infrastructure would cost you. USE them!
