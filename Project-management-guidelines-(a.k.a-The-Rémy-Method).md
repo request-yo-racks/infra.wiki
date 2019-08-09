@@ -46,14 +46,28 @@ Later in the process, you may need to start using paying services and cloud comp
 
 Contributors will have a wide range of skills. Use this to the advantage of your project. But to do so, you need to be able to accommodate all sorts of profiles.
 
-  * Think about all levels
-  * Think about non tech savvy people -- all backgrounds
+Junior people will come to learn how to collaborate to a project, to learn to work with people they may never meet in person, to tinker with a specific technology or library. There are tons of motivations that can drive contributors to your project. 
+
+For this reason, do the following:
+
+* Make it easy for people to get onboarded.
+  * Automate all the setup tasks using scripts/tools.
+  * Don't write pages of instructions in a wiki. A few lines at most should get people started.
+* Prepare all sorts of tasks. It is very unlikely that your project requires only experienced developers. You should think from graphic design to coding, via documentation.
+* Prepare easy assignments. They may seem absurd to you, but they are very beneficial to onboard newcomers.
+* Prepare harder assignments. More experienced contributors are often attracted by challenges
+* Think about non tech savvy people -- all backgrounds
+* Think about all levels
 
 ### Be ready to teach
 
 ### Put automation in your mindset
 
 ### Remember to Have fun
+
+There are way too many reasons to get stressed out in life. Your project must not be one. 
+
+Granted that it cannot be a constant source of joy, your new team and challenges must energize you without keeping you up at night. If it becomes the case, take a step back, relax and request more help. If you succeeded to create good relationships, it is most likely that your new team will want to support you.
 
 ### Checklist
 
