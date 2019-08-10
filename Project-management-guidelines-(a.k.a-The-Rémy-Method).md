@@ -22,7 +22,7 @@ Remember to release often. Don't wait for the perfect project.
 
 #### Define milestones
 
-Releases can be broken down into milestones. It will provide a better sense of achievement as people will be able to visually associate the percentage of advancement and the number of opened/closed issues to it.
+Releases can be broken down into milestones. It will provide a better sense of achievement as people will be able to visually connect the percentage of advancement and the number of opened/closed issues to the state of your project.
 
 You can see milestones as a group of issues targeting a similar goal.
 
@@ -59,7 +59,17 @@ For this reason, do the following:
 * Think about non tech savvy people -- all backgrounds
 * Think about all levels
 
+### Be ready to learn
+
+You may not have all the expertise, nor the perfect team required to bring your project to completion. Take some of the time slots you allocated to work on the project and re-assign it to learning time. This is your opportunity to sharpen your own saw.
+
+Use all the resources available to you such and not only the tutorials you can find on the net. Think about local meetups (which may also be good to spread the word about your project), only universities or education sites, and also people at your work place.
+
 ### Be ready to teach
+
+To work on your project, you have accumulated knowledge that may help other people work with you. Share it!
+
+Organize mini workshops on a specific topic. Plan some beginner topics (i.e. "using git and github") to ensure everybody in your team has solid foundations. At some point you will be able to assume it and thing will move faster. More advance contributors may be bored if you focus solely on the fundamentals. Prepare some more advance material (i.e. "profiling", advanced testing methods). Involve them in the process and ask them to train others too! Their skills will also be beneficial to yourself, a win-win situation.
 
 ### Put automation in your mindset
 
@@ -67,7 +77,7 @@ For this reason, do the following:
 
 There are way too many reasons to get stressed out in life. Your project must not be one. 
 
-Granted that it cannot be a constant source of joy, your new team and challenges must energize you without keeping you up at night. If it becomes the case, take a step back, relax and request more help. If you succeeded to create good relationships, it is most likely that your new team will want to support you.
+Granted that it cannot be a constant source of joy, your new team and challenges must energize you without keeping you up at night. If it becomes the case, take a step back, relax and request more help. If you succeeded to create good relationships with your members, it is most likely that your new team will want to support you.
 
 ### Checklist
 
