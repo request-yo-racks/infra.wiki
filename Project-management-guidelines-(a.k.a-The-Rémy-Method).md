@@ -73,6 +73,12 @@ Organize mini workshops on a specific topic. Plan some beginner topics (i.e. "us
 
 ### Put automation in your mindset
 
+Repeat after me: Automation is my best ally! 
+
+Automation frees you from repetitive and boring tasks, but also helps you scale your efforts. Any task that can be automated should be. Even if the first time it does not seem to make too much sense, next time you have to redo it you will thank yourself.
+
+It also ensures consistency when tasks are repeated.
+
 ### Remember to Have fun
 
 There are way too many reasons to get stressed out in life. Your project must not be one. 
