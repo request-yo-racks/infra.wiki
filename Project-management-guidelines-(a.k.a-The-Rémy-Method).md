@@ -63,7 +63,7 @@ For this reason, do the following:
 
 You may not have all the expertise, nor the perfect team required to bring your project to completion. Take some of the time slots you allocated to work on the project and re-assign it to learning time. This is your opportunity to sharpen your own saw.
 
-Use all the resources available to you such and not only the tutorials you can find on the net. Think about local meetups (which may also be good to spread the word about your project), only universities or education sites, and also people at your work place.
+Use all the resources available to you and not only the tutorials you can find on the net. Think about local meetups (which may also be good to spread the word about your project), online universities or education sites, and also people at your work place.
 
 ### Be ready to teach
 
