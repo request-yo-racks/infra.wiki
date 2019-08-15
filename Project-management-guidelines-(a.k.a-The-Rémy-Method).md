@@ -166,19 +166,23 @@ Example: Everything must be automated, everything must be tested, everything mus
 
 ## During the development process
 
-* Build your team
-  * Reward your members by promoting them
-    * Don't feel worried about doing so
-      * Nothing can really happen to your project
-      * Worst case scenario you should be able to revert anything bad
-      * There are probably multiple up to date copies of your project around
-    * It usually means a lot to the contributors!
-    * Organization members -- read-only access
-      * After a few relevant actions (couple PRs and/or reviews, attending meetings, etc.)
-      * Not associated to a team yet
-    * Co-maintainers -- write access
-      * After more significant actions
-        * At this point the member's involvement in the project is trusted
-        * Be sure that the member can start doing meaningful code reviews, on-boarding and advocating for the project
-      * Only members of specific teams gain write access
+### Build your team
 
+* Reward your members by promoting them
+  * Don't feel worried about doing so
+    * Nothing can really happen to your project
+    * Worst case scenario you should be able to revert anything bad
+    * There are probably multiple up to date copies of your project aroun
+  * It usually means a lot to the contributors!
+  * Organization members -- read-only access
+    * After a few relevant actions (couple PRs and/or reviews, attending meetings, etc.)
+    * Not associated to a team yet
+  * Co-maintainers -- write access
+    * After more significant actions
+      * At this point the member's involvement in the project is trusted
+      * Be sure that the member can start doing meaningful code reviews, on-boarding and advocating for the project
+    * Only members of specific teams gain write access
+
+### Your project is not everything!
+
+While you may live and breathe your project, it is critical to keep having a good time with your team! Organize events, go to a bar, a movie, go volunteer with other organizations dealing with a completely different problem (plant trees, distribute food with your local food bank, etc.).
