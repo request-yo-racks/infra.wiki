@@ -85,17 +85,6 @@ There are way too many reasons to get stressed out in life. Your project must no
 
 Granted that it cannot be a constant source of joy, your new team and challenges must energize you without keeping you up at night. If it becomes the case, take a step back, relax and request more help. If you succeeded to create good relationships with your members, it is most likely that your new team will want to support you.
 
-### Checklist
-
-- [ ] Define a recurring time slot in your calendar
-- [ ] Define project deadline(s)
-- [ ] Define project milestones
-- [ ] Setup a budget
-- [ ] Think about all profiles of contributors
-- [ ] Make sure you are prepared to teach
-- [ ] Think automation
-- [ ] Don't forget to have fun
-
 ## When you are ready to start
 
 ### Make sure to have...
@@ -132,15 +121,6 @@ Example: Everything must be automated, everything must be tested, everything mus
 
 ### Define project standards
 
-### Checklist
-
-- [ ] Relationship with stakeholder(s)
-- [ ] Deployment plan
-- [ ] Release pipeline
-- [ ] Core values
-- [ ] Minimal set of rules
-- [ ] Project standards
-
 ## At the very beginning of the process
 
 * Set expectations
@@ -156,13 +136,6 @@ Example: Everything must be automated, everything must be tested, everything mus
     * Use stale bot
 * Acquire a domain name
 * Design a logo or a mascot 
-
-### Checklist
-
-- [ ] Set expectations
-- [ ] Organize the project in a consistent and repeatable fashion
-- [ ] Acquire a domain name
-- [ ] Design a logo or a mascot
 
 ## During the development process
 
@@ -185,4 +158,35 @@ Example: Everything must be automated, everything must be tested, everything mus
 
 ### Your project is not everything!
 
-While you may live and breathe your project, it is critical to keep having a good time with your team! Organize events, go to a bar, a movie, go volunteer with other organizations dealing with a completely different problem (plant trees, distribute food with your local food bank, etc.).
+While you may live and breathe your project, it is critical to keep having a good time with your team and sometimes think about something else! 
+
+Organize events, go to a bar, a movie, go volunteer with other organizations dealing with a completely different problem (plant trees, distribute food with your local food bank, etc.).
+
+## Checklists
+
+### When you are thinking of starting 
+
+- [ ] Define a recurring time slot in your calendar
+- [ ] Define project deadline(s)
+- [ ] Define project milestones
+- [ ] Setup a budget
+- [ ] Think about all profiles of contributors
+- [ ] Make sure you are prepared to teach
+- [ ] Think automation
+- [ ] Don't forget to have fun
+
+### When you are ready to start
+
+- [ ] Relationship with stakeholder(s)
+- [ ] Deployment plan
+- [ ] Release pipeline
+- [ ] Core values
+- [ ] Minimal set of rules
+- [ ] Project standards
+
+### At the very beginning of the process
+
+- [ ] Set expectations
+- [ ] Organize the project in a consistent and repeatable fashion
+- [ ] Acquire a domain name
+- [ ] Design a logo or a mascot
