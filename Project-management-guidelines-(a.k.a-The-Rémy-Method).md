@@ -102,17 +102,33 @@ Granted that it cannot be a constant source of joy, your new team and challenges
 
 #### ...a strong relationship with your stakeholder(s)
 
+The stakeholders are the people who will benefit from your project. It is important to establish a good relationship with them. They will contribute to your project by providing feedback, asking for new features and even promoting the project.
+
+Without stakeholders, there is usually no point of starting a project, unless it is for an educational purpose.
+
 #### ...a deployment plan to start small but with a strategy to go big
+
+Your project must live somewhere, from its inception to its end of life. Between these two events your needs will evolve. So will your infrastructure. It makes no sense to start with a design supporting millions of users. 
+
+However, you should start with a simple infrastructure, and make it grow as your requirements change.
 
 #### ...a way to publish your work from the very early stages
 
+Even if your outcome is meaningless when you just begin your new endeavor, by building the full deployment pipelines, you will ensure that the future and more relevant versions will be published as soon as they are ready.
+
+It also helps building confidence with your crew as you ensure they will be able to show off the result of their work.
+
 ### Define core values:
 
-* Have fun, Meet people, Learn new things
+Your values must reflect your ethics. You must also make sure your contributors benefit from them while working with you.
+
+Example: Have fun, meet people, learn new things
 
 ### Define simple rules
 
-* Everything must be automated, Everything must be tested, Everything must be documented
+A set of simple rules will be useful to set expectations with your future collaborators. They must define the principles you value the most. Keep the list short, but make sure the rules are enforced.
+
+Example: Everything must be automated, everything must be tested, everything must be documented
 
 ### Define project standards
 
