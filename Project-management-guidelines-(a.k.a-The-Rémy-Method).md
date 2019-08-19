@@ -60,7 +60,7 @@ For this reason, do the following:
 
 ### Be ready to learn
 
-You may not have all the expertise, nor the perfect team required to bring your project to completion. Take some of the time slots you allocated to work on the project and re-assign it to learning time. This is your opportunity to sharpen your own saw.
+You may not have all the expertise, nor the perfect team required to bring your project to completion. Take some of the time slots you allocated to work on the project and re-assign them to learning time. This is your opportunity to sharpen your own saw.
 
 Use all the resources available to you and not only the tutorials you can find on the net. Think about local meetups (which may also be good to spread the word about your project), online universities or education sites, and also people at your work place.
 
@@ -74,7 +74,7 @@ Organize mini workshops on a specific topic. Plan some beginner topics (i.e. "us
 
 Repeat after me: Automation is my best ally! 
 
-Automation frees you from repetitive and boring tasks, but also helps you scale your efforts. Any task that can be automated should be. Even if the first time it does not seem to make too much sense, next time you have to redo it you will thank yourself.
+Automation frees you from repetitive and boring tasks, but also helps you scale your efforts. Any task that can be automated should be automated. Even if the first time it does not seem to make too much sense, next time you have to redo it you will thank yourself.
 
 It also ensures consistency when tasks are repeated.
 
@@ -114,11 +114,13 @@ Example: Have fun, meet people, learn new things
 
 ### Define simple rules
 
-A set of simple rules will be useful to set expectations with your future collaborators. They must define the principles you value the most. Keep the list short, but make sure the rules are enforced.
+A set of simple rules will be useful to set expectations with your future collaborators. They must define the principles you value the most. Keep the list short, but make sure the rules are enforced (preferably using automation).
 
 Example: Everything must be automated, everything must be tested, everything must be documented
 
 ### Define project standards
+
+They will help you formalize and express your needs for setting up a project, as well as ensure consistency between the various pieces. Creating a sense of uniformity will make things simpler for your contributors and increase their participation rate.
 
 ## At the very beginning of the process
 
@@ -131,6 +133,7 @@ Example: Everything must be automated, everything must be tested, everything mus
   * Implement your standards
     * Use scaffolding (i.e. cookiecutter)
   * Automate everything you can
+    * Use a CI system
     * Use mergify
     * Use stale bot
 * Acquire a domain name
