@@ -190,3 +190,8 @@ Organize events, go to a bar, a movie, go volunteer with other organizations dea
 - [ ] Organize the project in a consistent and repeatable fashion
 - [ ] Acquire a domain name
 - [ ] Design a logo or a mascot
+
+### During the development process
+
+- [ ] Build your team
+- [ ] Clear your mind
