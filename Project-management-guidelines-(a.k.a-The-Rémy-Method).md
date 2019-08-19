@@ -6,7 +6,7 @@ Starting a project is an amazing endeavor, but it requires a bit of planing and 
 
 ### Time management
 
-Time is your most precious asset. Manage it wisely! Makes sure that you show you value the time of your contributors as well.
+Time is your most precious asset. Manage it wisely! Make sure that you show you value the time of your contributors as well.
 
 #### Time box the effort regularly
 
