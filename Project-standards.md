@@ -138,7 +138,7 @@ https://github.com/
   * Unit tests:
     * Framework: Jest: https://jestjs.io/
     * Coverage: Jest: https://jestjs.io/
-* Maintainance tasks automation
+* Maintenance tasks automation
   * `package.json`: https://github.com/scrapd/scrapdviz/blob/master/package.json
 
 ## Go
@@ -147,9 +147,11 @@ https://github.com/
     * `goimports`
   * Linters
     * golangci-lint: https://golangci.com/
+  * Documentation
+    * godoc
   * Unit tests:
     * Framework: go test (built-in): `go test -v -cover -coverprofile=coverage.out  ./...`
-    * Coverage: go tool (built-in): `go tool cover -{out}=coverage.out`
-* Maintainance tasks automation
+    * Coverage: go tool (built-in): `go tool cover -html=coverage.out`
+* Maintenance tasks automation
   * [Invoke](https://github.com/pyinvoke/invoke)
   * Alternative: [Go Task](https://taskfile.dev) and [Mage](https://github.com/magefile/mage)
