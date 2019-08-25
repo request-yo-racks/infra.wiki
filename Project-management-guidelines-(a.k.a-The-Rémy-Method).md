@@ -12,11 +12,11 @@ Time is your most precious asset. Manage it wisely! Make sure that you show you 
 
 Procrastination is the enemy of success. To defeat it, make sure that you work routinely on your project. No excuses. Simply saying "I'll work on it during my free time" is a recipe for failure. People don't magically "have" time. You need to make the time for things that matter. And your project should matter!
 
-It is better to work 4 times 1h, than 1 time 4h. Set a recurring time slot in your calendar. Be consistent.
+It is better to work 4 times for 1 hour, than 1 time for 4 hours. Set a recurring time slot in your calendar. Be consistent.
 
 #### Set deadlines for releases
 
-This will help you and your contributors to gauge the progress more easily. It also helps with goals and the [Parkinson law](https://www.time-management-success.com/parkinsons-law.html).
+This will help you and your contributors to gauge the progress more easily. It also helps with goals and the [Parkinson's law](https://www.time-management-success.com/parkinsons-law.html).
 
 Remember to release often. Don't wait for the perfect project.
 
@@ -26,17 +26,17 @@ Releases can be broken down into milestones. It will provide a better sense of a
 
 You can see milestones as a group of issues targeting a similar goal.
 
-Combine it to a completion date and contributors can now associate the workload (done or left) with an amount of days.
+Combine it to a completion date and contributors can now associate the workload (done or left) with an amount of days. This information can be used to take the pulse of the project. An active project is more attractive to new contributors.
 
 A byproduct of using milestones is that you can often see them as mini releases! Leverage them to release often.
 
 ### Setup a budget
 
-A project does not necessarily need to be costly, but its price can quickly become exorbitant if you don't manage it properly.
+A project's price can quickly become exorbitant if you don't manage it properly; it does not have to be.
 
-However, a project should always be able to acquire a domain name (~$14/year). You do not need to get it right away, but you must be ready to get it when you will need it. Some people like to secure it as soon as possible, others only if/when they have something to show. That should be your only initial expenditure. And probably the only one, at least until you have a growing proof of concept.
+Your project will need a domain name (~$14/year). You do not need to get it right away, but you must be ready to get it when you will need it. Some people like to secure it as soon as possible, others only if/when they have something to show. That should be your only initial expenditure. And possibly the only one at all, at least until you have a growing proof of concept.
 
-Later in the process, you may need to start using paying services and cloud computing resources. Be sure to monitor their costs.  There are tools to accurately compute how much the infrastructure would cost you. Do NOT ignore them!
+As your project grows, you may need to start using paying services and cloud computing resources. Be sure to monitor their costs.  There are tools to accurately compute how much the infrastructure would cost you. Do NOT ignore them!
 * [AWS Simple Monthly calculator](https://calculator.s3.amazonaws.com/index.html), soon being replaced by [AWS Pricing Calculator](https://calculator.aws/#/)
 * [Google Cloud pricing calculator](https://cloud.google.com/products/calculator/)
 * [Azure pricing calculator](https://azure.microsoft.com/en-us/pricing/calculator/)
@@ -52,7 +52,7 @@ For this reason, do the following:
 * Make it easy for people to get onboarded.
   * Automate all the setup tasks using scripts/tools.
   * Don't write pages of instructions in a wiki. A few lines at most should get people started.
-* Prepare all sorts of tasks. It is very unlikely that your project requires only experienced developers. You should think from graphic design to coding, via documentation.
+* Prepare all sorts of tasks. It is very unlikely that your project requires only experienced developers. Offer work from graphic design to coding, via documentation, to anything else helpful.
 * Prepare easy assignments. They may seem absurd to you, but they are very beneficial to onboard newcomers.
 * Prepare harder assignments. More experienced contributors are often attracted by challenges
 * Think about non tech savvy people -- all backgrounds
@@ -68,7 +68,7 @@ Use all the resources available to you and not only the tutorials you can find o
 
 To work on your project, you have accumulated knowledge that may help other people work with you. Share it!
 
-Organize mini workshops on a specific topic. Plan some beginner topics (i.e. "using git and github") to ensure everybody in your team has solid foundations. At some point you will be able to assume it and thing will move faster. More advance contributors may be bored if you focus solely on the fundamentals. Prepare some more advance material (i.e. "profiling", advanced testing methods). Involve them in the process and ask them to train others too! Their skills will also be beneficial to yourself, a win-win situation.
+Organize mini workshops on a specific topic. Plan some beginner topics (i.e. "using git and github") to ensure everybody in your team has solid foundations. At some point you will be able to assume it and thing will move faster. More advance contributors may be bored if you focus solely on the fundamentals. Prepare some more advanced material (i.e. "profiling", advanced testing methods). Involve them in the process and ask them to train others too! Their skills will also be beneficial to yourself, a win-win situation.
 
 ### Put automation in your mindset
 
@@ -128,7 +128,7 @@ They will help you formalize and express your needs for setting up a project, as
   * Use your core values and rules
 * Organize the projects
   * Be consistent across all projects
-    * Define labels (sames for ALL projects)
+    * Use consistent labels to categorize your issues across all projects
     * Create teams
   * Implement your standards
     * Use scaffolding (i.e. cookiecutter)
