@@ -2,7 +2,7 @@ These guidelines are a collection of concepts gathered from leading several proj
 
 ## When you are thinking of starting 
 
-Starting a project is an amazing endeavor, but it requires a bit of planing and preparation beforehand. Here is a list of items you should consider first.
+Starting a project is an amazing endeavor, but it requires a bit of planning and preparation beforehand. Here is a list of items you should consider first.
 
 ### Time management
 
@@ -30,7 +30,7 @@ Combine it to a completion date and contributors can now associate the workload 
 
 A byproduct of using milestones is that you can often see them as mini releases! Leverage them to release often.
 
-### Setup a budget
+### Set up a budget
 
 A project's price can quickly become exorbitant if you don't manage it properly; it does not have to be.
 
@@ -68,7 +68,7 @@ Use all the resources available to you and not only the tutorials you can find o
 
 To work on your project, you have accumulated knowledge that may help other people work with you. Share it!
 
-Organize mini workshops on a specific topic. Plan some beginner topics (i.e. "using git and github") to ensure everybody in your team has solid foundations. At some point you will be able to assume it and thing will move faster. More advance contributors may be bored if you focus solely on the fundamentals. Prepare some more advanced material (i.e. "profiling", advanced testing methods). Involve them in the process and ask them to train others too! Their skills will also be beneficial to yourself, a win-win situation.
+Organize mini workshops on a specific topic. Plan some beginner topics (i.e. "using git and github") to ensure everybody in your team has solid foundations. At some point you will be able to assume it and things will move faster. More advanced contributors may be bored if you focus solely on the fundamentals. Prepare some more advanced material (i.e. "profiling", advanced testing methods). Involve them in the process and ask them to train others too! Their skills will also be beneficial to yourself, a win-win situation.
 
 ### Put automation in your mindset
 
@@ -147,7 +147,7 @@ They will help you formalize and express your needs for setting up a project, as
   * Don't feel worried about doing so
     * Nothing can really happen to your project
     * Worst case scenario you should be able to revert anything bad
-    * There are probably multiple up to date copies of your project aroun
+    * There are probably multiple up to date copies of your project around
   * It usually means a lot to the contributors!
   * Organization members -- read-only access
     * After a few relevant actions (couple PRs and/or reviews, attending meetings, etc.)
