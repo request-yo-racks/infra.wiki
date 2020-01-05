@@ -35,6 +35,7 @@ To allow the developers to start quickly, generators will be provided when appli
 * Projects must use templates
   * Issues
   * Pull Request
+* Projects must use meaningful labels
 * Projects must be documented
 * Projects must automate all their maintenance tasks
   * Must ensure reproducibility
