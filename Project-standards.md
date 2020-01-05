@@ -22,6 +22,7 @@ To allow the developers to start quickly, generators will be provided when appli
   * Documentation
   * Unit test
   * Coverage
+    * Reaching 100% coverage is not the end goal
     * Must never regress
     * Think about your teammates who worked on increasing this coverage 
     * Use online services like https://coveralls.io/ or https://codecov.io/
@@ -50,7 +51,7 @@ Recommendations are provided to help the developers choose the right tool for th
   * Github
     * [Issues](https://github.com/scrapd/scrapd/blob/master/.github/ISSUE_TEMPLATE.md)
     * [Pull Requests](https://github.com/scrapd/scrapd/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
-    * [Contributing](https://github.com/scrapd/scrapd/blob/master/.github/CONTRIBUTING.rst
+    * [Contributing](https://github.com/scrapd/scrapd/blob/master/.github/CONTRIBUTING.rst)
 
 ### Python
 
@@ -92,20 +93,20 @@ Recommendations are provided to help the developers choose the right tool for th
 * Packaging
   * Use PBR to create a package (https://docs.openstack.org/pbr/latest/)
     * Package the application as a wheel (.whl) (https://pypi.org/project/wheel/)
-  * _Alternative_: [Poetry](https://github.com/sdispater/poetry)
+  * _Alternative_: [Poetry](https://github.com/sdispater/poetry)(does dependency+package management)
 * CI tasks
   * Formatter
-    * YAPF: https://github.com/google/yapf
-    * _Alternative_: [Black](https://github.com/python/black)
+    * [Black](https://github.com/python/black)
+    * _Alternative_: [YAPF](https://github.com/google/yapf)
   * Linters
-    * pycodestyle (https://github.com/PyCQA/pycodestyle)
-    * pydocstyle (https://github.com/PyCQA/pydocstyle)
+    * [pycodestyle](https://github.com/PyCQA/pycodestyle)
+    * [pydocstyle](https://github.com/PyCQA/pydocstyle)
   * Static analyzers
-    * PyFlakes (https://github.com/PyCQA/pyflakes)
-    * Pylint (https://github.com/PyCQA/pylint)
-    * McCabe's script (https://github.com/PyCQA/mccabe)
+    * [PyFlakes](https://github.com/PyCQA/pyflakes)
+    * [Pylint](https://github.com/PyCQA/pylint)
+    * [McCabe's script](https://github.com/PyCQA/mccabe)
   * Documentation
-    * Sphinx (http://www.sphinx-doc.org/en/master/)
+    * [Sphinx](http://www.sphinx-doc.org/en/master/)
   * Unit tests
     * Pytest with plugins (https://docs.pytest.org/en/latest/)
       * [pytest-asyncio](https://github.com/pytest-dev/pytest-asyncio)
@@ -123,21 +124,20 @@ Recommendations are provided to help the developers choose the right tool for th
 
 #### Remarks
 
-* Flake8 (https://github.com/PyCQA/flake8) can be used as a wrapper for PyFlakes, pycodestyle, and Ned Batchelder's McCabe script.
-* Tox (https://tox.readthedocs.io/en/latest/) can be used as an alternative to orchestrate **ALL** the CI tasks.
-https://github.com/
+* [Flake8](https://github.com/PyCQA/flake8) can be used as a wrapper for PyFlakes, pycodestyle, and Ned Batchelder's McCabe script.
+* [Tox](https://tox.readthedocs.io/en/latest/) can be used as an alternative to orchestrate **ALL** the CI tasks.
 * [EditorConfig](https://editorconfig.org/) should be use to standardize editor configurations.
 
 ## Node.js/React
 
 * CI Tasks
   * Formatter
-    * Prettier: https://prettier.io/
+    * [Prettier](https://prettier.io/)
   * Linters
-    * ESLint: https://eslint.org/
+    * [ESLint](https://eslint.org/)
   * Unit tests:
-    * Framework: Jest: https://jestjs.io/
-    * Coverage: Jest: https://jestjs.io/
+    * Framework: [Jest](https://jestjs.io/)
+    * Coverage: [Jest](https://jestjs.io/)
 * Maintenance tasks automation
   * `package.json`: https://github.com/scrapd/scrapdviz/blob/master/package.json
 
@@ -146,7 +146,7 @@ https://github.com/
 * Formatter
     * `goimports`
   * Linters
-    * golangci-lint: https://golangci.com/
+    * [golangci-lint](https://golangci.com/)
   * Documentation
     * godoc
   * Unit tests:
@@ -155,3 +155,18 @@ https://github.com/
 * Maintenance tasks automation
   * [Invoke](https://github.com/pyinvoke/invoke)
   * Alternative: [Go Task](https://taskfile.dev) and [Mage](https://github.com/magefile/mage)
+
+## Ruby
+
+* Formatter
+  * [rubocop](https://www.rubocop.org/en/stable/)
+* Linters
+  * [rubocop](https://www.rubocop.org/en/stable/)
+* Static analyzers
+  * [rubocop](https://www.rubocop.org/en/stable/)
+* Documentation
+  * [yard](https://yardoc.org/)
+* Unit test
+  * [rspec](https://rspec.info/)
+* Coverage
+  * [simplecov](https://github.com/colszowka/simplecov)
