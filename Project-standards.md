@@ -20,7 +20,7 @@ To allow the developers to start quickly, generators will be provided when appli
     * Docstrings
   * Static analyzers
   * Documentation
-  * Unit test
+  * Unit/Feature tests
   * Coverage
     * Reaching 100% coverage is not the end goal
     * Must never regress
